@@ -14,6 +14,7 @@ Here is **Yijian Lu (Lucas, 呂奕鑒)**. I am currently a year-one Ph.D student
 
 🆕 News and Updates
 ======
+- **2026.12:** 🎉🎉 A first-author paper is accepted to ICLR 2027!
 - **2024.08:** 🎉🎉 Excited to announce the our paper: [“A Survey of Text Watermarking in the Era of Large Language Models”](https://survey-text-watermark.github.io/index.html) is accepted by [ACM Computing Surveys](https://dl.acm.org/journal/csur)!
 - **2024.08:** Glad to serve as a reviewer for [ICLR 2025](https://iclr.cc/)
 - **2024.07:** Glad to serve as a reviewer for [ICONIP 2024](https://iconip2024.org/)
